@@ -190,7 +190,7 @@
     "sqlite-vec": "npm:@aiany/sqlite-vec@0.1.10-alpha.4.aiany.2",
     "tesseract.js": "6.0.1",
     "ts-ebml": "3.0.2",
-    "ws": "^8.21.0",
+    "ws": "^8.23.0",
     "zod": "4.6.6"
   },
   "devDependencies": {
